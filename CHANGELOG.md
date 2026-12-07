@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.4](https://github.com/KroderDev/magnus/compare/v1.4.3...v1.4.4) (2026-12-07)
+
+
+### Build System
+
+* **deps:** bump the minor-and-patch group across 1 directory with 4 updates ([393850b](https://github.com/KroderDev/magnus/commit/393850ba87f59e6a3f6ce4b94fb765c1f11cb994))
+* **deps:** bump the minor-and-patch group across 1 directory with 4 updates ([dfe3cf9](https://github.com/KroderDev/magnus/commit/dfe3cf9fe9b53d607f9c69d377bd86309cf87c6d))
+
 ## [1.4.3](https://github.com/KroderDev/magnus/compare/v1.4.2...v1.4.3) (2026-11-22)
 
 
